@@ -1,0 +1,52 @@
+{
+  "schema": "orangepro.fixture_manifest.v1",
+  "source": {
+    "merged_sha": "3f163da9211babfe835c8ec883ee3085d9a55aab"
+  },
+  "environment": {
+    "image": "node@sha256:e13726ca604184d7a91fcacab1fc09eefd642dc28e79ac34e85540dd93b78cfb",
+    "platform": "linux/arm64",
+    "node": "v22.23.5",
+    "variables": {
+      "GIT_AUTHOR_NAME": "OrangePro fixture",
+      "GIT_AUTHOR_EMAIL": "fixture@example.invalid",
+      "GIT_COMMITTER_NAME": "OrangePro fixture",
+      "GIT_COMMITTER_EMAIL": "fixture@example.invalid"
+    }
+  },
+  "limits": {
+    "memory": "4g",
+    "cpus": 4,
+    "processes": 512,
+    "container_deadline_seconds": 600
+  },
+  "dependencies": {},
+  "commands": {
+    "install": [
+      "pnpm",
+      "install",
+      "--frozen-lockfile"
+    ],
+    "full_suite_expanded": [
+      "vitest",
+      "run"
+    ],
+    "build": [
+      "tsdown"
+    ]
+  },
+  "baseline": {
+    "passing": 810,
+    "failing": 0,
+    "pending": 2
+  },
+  "allowed_patch_paths": {
+    "patterns": [
+      "packages/*/src/*.test.ts"
+    ],
+    "never": [
+      "src/**",
+      "package.json"
+    ]
+  }
+}

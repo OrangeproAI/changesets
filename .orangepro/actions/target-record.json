@@ -1,0 +1,77 @@
+{
+  "version": "orangepro.target_record.v1",
+  "identity": {
+    "merged_commit": "3f163da9211babfe835c8ec883ee3085d9a55aab",
+    "package_root": "packages/apply-release-plan",
+    "file": "packages/apply-release-plan/src/version-package.ts",
+    "symbol_id": "sym:packages/apply-release-plan/src/version-package.ts#getDependencyVersionEdits",
+    "name": "getDependencyVersionEdits",
+    "fn_kind": "declaration",
+    "statement": {
+      "lines": {
+        "start": 27,
+        "end": 115
+      },
+      "bytes": {
+        "start": 911,
+        "end": 3815
+      }
+    },
+    "function": {
+      "lines": {
+        "start": 27,
+        "end": 115
+      },
+      "bytes": {
+        "start": 911,
+        "end": 3815
+      }
+    },
+    "body": {
+      "lines": {
+        "start": 37,
+        "end": 115
+      },
+      "bytes": {
+        "start": 1220,
+        "end": 3815
+      }
+    },
+    "file_sha256": "18c3df332f0c96ae03a25cefb5d6b3a6af9f954b02984a0ca3208b070f6ee3ad",
+    "function_sha256": "e74d85d5ba4d37ed3a0b55be80e4ef09a3bb1f9c382d14ebdfdedc6ce8939b9e",
+    "mutation_route": "position",
+    "declared_name": "getDependencyVersionEdits"
+  },
+  "selection": {
+    "base_commit": "b7ac89047415cd3e5ebba170b9ffdc0dc81777e7",
+    "mode": "first_parent",
+    "blocks": [
+      {
+        "file": "packages/apply-release-plan/src/version-package.ts",
+        "new_start": 44,
+        "new_count": 2,
+        "old_start": 42,
+        "old_count": 1
+      },
+      {
+        "file": "packages/apply-release-plan/src/version-package.ts",
+        "new_start": 48,
+        "new_count": 0,
+        "old_start": 46,
+        "old_count": 1
+      },
+      {
+        "file": "packages/apply-release-plan/src/version-package.ts",
+        "new_start": 106,
+        "new_count": 1,
+        "old_start": 104,
+        "old_count": 1
+      }
+    ],
+    "reason": "text_changed",
+    "rank": 7,
+    "uncertainty": [],
+    "text_changed": true,
+    "change_kind": "text_not_classified"
+  }
+}

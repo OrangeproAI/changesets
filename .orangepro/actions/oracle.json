@@ -1,0 +1,36 @@
+{
+  "version": "orangepro.oracle.v1",
+  "target_record_sha256": "e06658cb6fa62d5ec282479e2d53ca253ed80e1a34d5018b7bbebc39d004c680",
+  "symbol_id": "sym:packages/apply-release-plan/src/version-package.ts#getDependencyVersionEdits",
+  "behavior": "A dependent's caret range on a package released as a minor is moved to the new version.",
+  "entry_point": "getDependencyVersionEdits(packageJson, versionsToUpdate, options)",
+  "inputs": "pkg-b depends on pkg-a ^1.0.0; pkg-a is released 1.0.0 to 1.1.0 (minor)",
+  "expected": "one edit: dependencies.pkg-a becomes ^1.1.0",
+  "excluded_inputs": "inputs outside the one named",
+  "why_observable": "the returned value is what a caller reads",
+  "basis": [
+    {
+      "kind": "current_behavior",
+      "ref": "commit 3f163da9211b",
+      "note": "one edit: dependencies.pkg-a becomes ^1.1.0"
+    }
+  ],
+  "witness": {
+    "file": "witness.mjs",
+    "sha256": "4480957b8c9d434e8cd507c6c77167a8dbf05148c92a7c15087dc9d65ef4d569",
+    "input": "pkg-b depends on pkg-a ^1.0.0; pkg-a is released 1.0.0 to 1.1.0 (minor)"
+  },
+  "assisted": {
+    "flag": true,
+    "visible_before": [
+      "the merged change and its own test",
+      "control, written after seeing the outcome: an earlier unapproved run of this same fault by lane B"
+    ]
+  },
+  "approval": {
+    "status": "approved",
+    "by": "the owner",
+    "at": "2026-11-24",
+    "where": "lane B session, as a control only: never a finding or a fair test, kept out of any report section about gaps"
+  }
+}

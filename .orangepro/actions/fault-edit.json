@@ -1,0 +1,29 @@
+{
+  "location": {
+    "version": "orangepro.location.v1",
+    "file": "packages/apply-release-plan/src/version-package.ts",
+    "file_sha256": "18c3df332f0c96ae03a25cefb5d6b3a6af9f954b02984a0ca3208b070f6ee3ad",
+    "route": "position",
+    "name": "getDependencyVersionEdits",
+    "statement": {
+      "start": 911,
+      "end": 3815
+    },
+    "function": {
+      "start": 911,
+      "end": 3815
+    },
+    "function_sha256": "e74d85d5ba4d37ed3a0b55be80e4ef09a3bb1f9c382d14ebdfdedc6ce8939b9e",
+    "body": {
+      "start": 1220,
+      "end": 3815
+    },
+    "edit": {
+      "start": 1504,
+      "end": 1519,
+      "original_sha256": "9a8e07da8b7d7b92903093080791994e2a4e4c6702dedf9dc0ab97d832fc2951",
+      "replacement": "type !== \"none\""
+    }
+  },
+  "original_text": "type === \"none\""
+}

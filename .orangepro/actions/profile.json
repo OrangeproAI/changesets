@@ -1,0 +1,24 @@
+{
+  "version": "orangepro.actions_profile.v1",
+  "base_branch": "main",
+  "orangepro": {
+    "version": "0.2.64",
+    "build_sha256": "69d4d5cdc04054befa9e09aa58a9cb236dffdd13c64229d3a6997132ae54ed8d"
+  },
+  "fixture": {
+    "manifest": "fixture-manifest.json",
+    "lockfile": null
+  },
+  "target_record": "target-record.json",
+  "oracle": "oracle.json",
+  "witness": "witness.mjs",
+  "fault_edit": "fault-edit.json",
+  "tests": [
+    "packages/apply-release-plan/src/index.test.ts"
+  ],
+  "full_suite": true,
+  "candidate": null,
+  "limits": {
+    "total_minutes": 20
+  }
+}
